@@ -36,6 +36,9 @@ case "$TERM" in
     xterm-color) color_prompt=yes;;
     xterm-256color) color_prompt=yes;;
     screen-256color) color_prompt=yes;;
+    alacritty) color_prompt=yes;;
+    xterm-kitty) color_prompt=yes;;
+    xterm-ghostty) color_prompt=yes;;
 esac
 
 if [ "$color_prompt" = yes ]; then
@@ -90,3 +93,8 @@ fi
 fixssh() {
     eval $(tmux show-env -s |grep '^SSH_')
 }
+
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
+[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+export PATH="$HOME/.local/bin:$PATH"
