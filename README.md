@@ -26,6 +26,18 @@ distribution's default `~/.bashrc`; the script lists any that are in the way.
 
 Then start tmux and press prefix + `I` to install the tmux plugins (tpm is a submodule).
 
+Apps
+----
+
+`Brewfile` lists the Homebrew packages and Flatpaks I installed myself. Restore them with:
+
+    brew bundle --file=~/.config/dotfiles/dotfiles/Brewfile
+
+After installing or removing apps, regenerate it with `./brewfile-dump.sh`. It runs
+`brew bundle dump` and leaves out what the OS installs by itself, using the OS's own
+preinstall lists in `/usr/share/flatpak/preinstall.d` and
+`/usr/share/ublue-os/homebrew/preinstall.d` (where they exist).
+
 Adding a config
 ---------------
 
