@@ -1,4 +1,5 @@
 brew "balena-cli"
+brew "gh"
 brew "herdr"
 brew "socat"
 brew "stow"
