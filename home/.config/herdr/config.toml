@@ -1,0 +1,18 @@
+onboarding = false
+
+[keys]
+prefix = "ctrl+a"
+last_pane = "prefix+a"
+
+[ui]
+# tmux-style: only shared dividers between panes, no outside frame
+pane_outer_borders = false
+pane_gaps = false
+sidebar_width = 34
+sidebar_max_width = 48
+# agent list as attention queue: blocked/done agents first
+agent_panel_sort = "priority"
+
+[ui.toast]
+# in-app popups so prefix+o can jump to the notifying pane while one is visible
+delivery = "herdr"
